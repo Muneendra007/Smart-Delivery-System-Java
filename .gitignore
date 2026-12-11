@@ -1,0 +1,14 @@
+target/
+venv/
+*.log
+*.log.*
+*.txt
+*.csv
+.DS_Store
+.idea/
+.vscode/
+*.class
+.env
+db.properties
+config/db.properties
+src/main/resources/db.properties

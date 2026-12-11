@@ -1,0 +1,5 @@
+# Copy this file to db.properties (project root or src/main/resources/) and update with your MySQL credentials.
+# Environment variables SDS_DB_URL, SDS_DB_USER, and SDS_DB_PASSWORD take precedence over this file.
+db.url=jdbc:mysql://localhost:3306/SmartDeliveryDB
+db.user=root
+db.password=
